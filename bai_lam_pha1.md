@@ -3,7 +3,7 @@
 - **Mã đề:** 10
 - **Họ tên:NguyenVietDuc**
 - **Lớp:CNTT4**
-- **Link repository:**
+- **Link repository:[github.com/moniaoter-ship-it/HN-KS25-CNTT4_CTDL-GT_H01](https://github.com/moniaoter-ship-it/HN-KS25-CNTT4_CTDL-GT_H01)**
 - **Hệ điều hành (Windows/macOS):Windows**
 - **Phiên bản Python (gõ `python --version`):3.14.5**
 
